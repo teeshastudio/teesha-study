@@ -145,11 +145,11 @@
     ouvrir.addEventListener("click", () => {
       const form = formulaireInscription({
         bouton: "Recevoir " + (item.nomCourt || "la ressource"),
-        mentions: ["En la recevant, tu rejoins aussi " + N.titre + ", ma newsletter. Désinscription en 1 clic."],
+        mentions: ["En recevant " + (item.nomCourt || "cette ressource") + ", tu rejoins aussi " + N.titre + ", ma newsletter. Désinscription en 1 clic."],
         apresEnvoi: () => el("div", { class: "lm-merci" },
           el("p", {}, "C'est à toi ! 🎉"),
           el("a", { class: "btn btn-large", href: item.fichier, download: "", target: "_blank", rel: "noopener" }, "Télécharger " + (item.nomCourt || "") + " ↓"),
-          el("small", {}, "Imprime-la ou garde-la dans ton téléphone."),
+          item.conseil ? el("small", {}, item.conseil) : null,
         ),
       });
       zone.replaceChildren(form);

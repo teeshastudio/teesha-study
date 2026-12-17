@@ -61,6 +61,23 @@ window.TEESHA = {
       couverture: "checklist-couverture.png",
       fichier: "checklist-avant-de-poster.pdf",
       bouton: "Je la reçois gratuitement",
+      conseil: "Imprime-la ou garde-la dans ton téléphone.",
+      visible: true,
+    },
+    {
+      type: "Calendrier",
+      titre: "30 jours pour arrêter de poster au hasard",
+      nomCourt: "le calendrier",
+      description: "Le calendrier Instagram des commerces de Guadeloupe.",
+      points: [
+        "Une fiche par jour, avec l'accroche prête à adapter",
+        "4 semaines : se montrer, prouver, éduquer, vendre",
+        "2 rythmes au choix : défi 30 jours ou 3 posts par semaine",
+      ],
+      couverture: "calendrier-couverture.png",
+      fichier: "calendrier-30-jours.pdf",
+      bouton: "Je le reçois gratuitement",
+      conseil: "Garde-le dans ton téléphone et ouvre la fiche du jour.",
       visible: true,
     },
     // Lien simple (sans formulaire) : utilise "lien" au lieu de "fichier"
