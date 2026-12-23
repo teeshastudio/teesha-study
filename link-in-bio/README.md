@@ -19,7 +19,6 @@ Ouvre `contenu.js` et :
 
 - **Changer de numéro WhatsApp** : modifie seulement la ligne `const WHATSAPP = "590..."` tout en haut (590 + ton numéro sans le 0). Tous les boutons WhatsApp suivent.
 - **Mini-audit offert** : bloc `offre` (mets `visible: false` pour le cacher).
-
 - **Ajouter un lead magnet** : copie un bloc `{ ... },` dans `ressourcesGratuites`, puis change le titre, la description et le `lien`. Le lien mène à ta page d'inscription (Systeme.io, MailerLite, Brevo, Kit…).
 - **Ajouter un produit** : même chose dans `boutique`. Le `lien` est ton lien de paiement (Stripe Payment Link, Gumroad, Systeme.io…).
 - **Masquer sans supprimer** : `visible: false`.
