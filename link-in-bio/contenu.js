@@ -63,7 +63,6 @@ window.TEESHA = {
   // Boutons secondaires (plus discrets)
   liensSecondaires: [
     { icone: "🌐", titre: "Découvrir mon site et mes services", lien: "https://teeshastudio.pages.dev/" },
-    { icone: "📝", titre: "Formulaire de premier contact", lien: "https://formulairets.netlify.app/" },
   ],
 
   // RESSOURCES GRATUITES (lead magnets)
