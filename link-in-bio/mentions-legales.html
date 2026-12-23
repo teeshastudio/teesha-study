@@ -6,30 +6,22 @@
   <title>Mentions légales · Teesha Studio</title>
   <meta name="robots" content="noindex">
   <link rel="icon" href="favicon.png">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&family=Space+Grotesk:wght@700&display=swap" rel="stylesheet">
   <style>
-    :root {
-      --fond: #1b1b1b;
-      --texte: #f5f5f0;
-      --texte-doux: #b9b9b0;
-      --citron: #c5e478;
-      --bord: #333;
-    }
+    @font-face { font-family: "DM Sans"; font-style: normal; font-weight: 400 700; font-display: swap; src: url(dm-sans.woff2) format("woff2"); }
+    :root { --fond: #FAFAF7; --texte: #0D0D0D; --gris: #5C5C57; --ligne: #E4E4DE; --violet: #4C1D95; --vert: #A3E635; }
     * { box-sizing: border-box; margin: 0; padding: 0; }
-    body { background: var(--fond); color: var(--texte); font: 400 15px/1.65 "Poppins", system-ui, sans-serif; }
-    .page { max-width: 680px; margin: 0 auto; padding: 24px 16px 48px; }
-    .retour { display: inline-block; color: var(--citron); font-weight: 500; margin-bottom: 28px; }
-    h1, h2 { font-family: "Space Grotesk", sans-serif; line-height: 1.2; }
-    h1 { font-size: 28px; margin-bottom: 6px; }
-    h2 { font-size: 20px; margin: 40px 0 12px; padding-top: 24px; border-top: 1px solid var(--bord); }
-    h3 { font-size: 15px; font-weight: 600; margin: 22px 0 6px; }
-    p, ul { color: var(--texte-doux); margin-bottom: 10px; }
+    body { background: var(--fond); color: var(--texte); font: 400 16px/1.65 "DM Sans", system-ui, sans-serif; }
+    .page { max-width: 680px; margin: 0 auto; padding: 24px 18px 48px; }
+    .retour { display: inline-block; font-weight: 600; margin-bottom: 28px; text-decoration: none; border-bottom: 3px solid var(--vert); }
+    h1, h2 { line-height: 1.15; letter-spacing: -.022em; }
+    h1 { font-size: 32px; margin-bottom: 6px; }
+    h2 { font-size: 23px; margin: 40px 0 12px; padding-top: 24px; border-top: 1px solid var(--ligne); }
+    h3 { font-size: 16px; font-weight: 700; margin: 22px 0 6px; }
+    p, ul { color: var(--gris); margin-bottom: 10px; }
     ul { padding-left: 20px; }
-    strong { color: var(--texte); font-weight: 500; }
-    a { color: var(--citron); }
-    .maj { font-size: 13px; color: var(--texte-doux); }
+    strong { color: var(--texte); font-weight: 600; }
+    a { color: var(--violet); }
+    .maj { font-size: 14px; }
   </style>
 </head>
 <body>
@@ -87,6 +79,10 @@
         vous en désinscrire à tout moment.
       </li>
       <li>
+        <strong>Messages WhatsApp</strong> : quand vous m'écrivez sur WhatsApp (projet, mini-audit),
+        votre numéro et vos messages servent uniquement à vous répondre et à échanger sur votre projet.
+      </li>
+      <li>
         <strong>Formulaire « Premier contact »</strong> : les informations que vous y renseignez servent
         uniquement à répondre à votre demande et à échanger sur votre projet.
       </li>
@@ -98,13 +94,13 @@
       <li><strong>Brevo</strong> (Sendinblue SAS, Paris, France) : gestion de la newsletter, données hébergées dans l'Union européenne.</li>
       <li><strong>Netlify</strong> (États-Unis) : hébergement du formulaire « Premier contact ».</li>
       <li><strong>GitHub</strong> (États-Unis) : hébergement de ce site, qui peut enregistrer l'adresse IP des visiteurs pour des raisons de sécurité.</li>
-      <li><strong>Google Fonts</strong> : affichage des polices de caractères, ce qui transmet votre adresse IP à Google.</li>
+      <li><strong>WhatsApp</strong> (WhatsApp Ireland Ltd, groupe Meta) : messagerie, si vous choisissez de m'écrire par ce biais.</li>
     </ul>
 
     <h3>Combien de temps ?</h3>
     <p>
       Jusqu'à votre désinscription. Sans aucune interaction de votre part pendant 3 ans,
-      vos données sont supprimées. Les échanges du formulaire « Premier contact » sont conservés
+      vos données sont supprimées. Les échanges du formulaire « Premier contact » et sur WhatsApp sont conservés
       3 ans après le dernier contact.
     </p>
 

@@ -8,39 +8,62 @@
    - Pour masquer un élément sans le supprimer : visible: false
    ========================================================= */
 
+// Ton numéro WhatsApp Business (indicatif 590 + numéro sans le 0)
+const WHATSAPP = "590691244375";
+// Crée un lien WhatsApp avec un message déjà écrit
+const wa = (message) => "https://wa.me/" + WHATSAPP + (message ? "?text=" + encodeURIComponent(message) : "");
+
 window.TEESHA = {
   profil: {
-    nom: "teesha_studio",
-    bio: "Une com' qui tient la route pour les entrepreneurs et TPE de Guadeloupe.\nPas de blabla, du concret.",
+    nom: "Teesha Studio",
+    accroche: "Le marketing", // affiché en gros, suivi du mot surligné
+    accrocheSurlignee: "sans filtre",
+    bio: "J'aide les entrepreneurs de Guadeloupe à se démarquer, avec des réseaux et une image qui leur ressemblent.",
   },
 
   reseaux: [
     { reseau: "instagram", lien: "https://www.instagram.com/teesha_studio/" },
     { reseau: "tiktok", lien: "https://www.tiktok.com/@teesha.studio" },
-    { reseau: "whatsapp", lien: "https://wa.me/590690233622" },
+    { reseau: "whatsapp", lien: wa() },
+    { reseau: "site", lien: "https://teeshastudio.pages.dev/" },
     // { reseau: "linkedin",  lien: "https://www.linkedin.com/in/..." },
-    // { reseau: "pinterest", lien: "https://www.pinterest.fr/..." },
-    // { reseau: "email",     lien: "mailto:contact@teesha-studio.fr" },
+    // { reseau: "email",     lien: "mailto:..." },
   ],
 
-  // Gros boutons verts en haut de page
+  // Gros boutons en haut de page
+  // icone : "whatsapp" ou rien
   liensPrincipaux: [
-    { titre: "Premier contact — Teesha Studio", sousTitre: "Parlons de ton projet", lien: "https://formulairets.netlify.app/" },
+    {
+      titre: "Parlons de ton projet",
+      sousTitre: "Réponse rapide sur WhatsApp",
+      icone: "whatsapp",
+      lien: wa("Coucou Liyah ! J'ai vu ton lien en bio et j'aimerais te parler de mon projet."),
+    },
   ],
 
-  // Bloc portfolio (sous les gros boutons verts)
-  // apercus : 3 images de projets déposées dans ce dossier, ex. ["projet-1.jpg", "projet-2.jpg", "projet-3.jpg"]
+  // Offre mise en avant (carte verte). Mets visible: false pour la masquer.
+  offre: {
+    etiquette: "Offert",
+    titre: "Ton mini-audit Instagram",
+    texte: "Je regarde ta bio, tes visuels et tes posts, puis je t'envoie 3 recommandations à appliquer toi-même.",
+    bouton: "Demander mon mini-audit",
+    lien: wa("Coucou Liyah ! Je voudrais un mini-audit de mon Instagram. Mon compte : @"),
+    visible: true,
+  },
+
+  // Bloc projets (aperçus = images déposées dans ce dossier)
   portfolio: {
-    titre: "Mon portfolio",
-    description: "Identités visuelles, réseaux sociaux, supports de com' : découvre mes réalisations.",
-    bouton: "Voir mes réalisations",
-    lien: "https://portfolio-teeshastudio.netlify.app/",
-    apercus: [],
+    titre: "Des marques d'ici, des images qui parlent",
+    description: "Karuk & Juice, OQUO, BNB Gagnant… Découvre les projets sur mon site.",
+    bouton: "Voir mes projets",
+    lien: "https://teeshastudio.pages.dev/#projets",
+    apercus: ["projet-karuk.webp", "projet-oquo.webp", "projet-teesha.webp"],
   },
 
   // Boutons secondaires (plus discrets)
   liensSecondaires: [
-    { icone: "🌐", titre: "Découvrir mon site", lien: "https://teeshastudiogp.netlify.app/" },
+    { icone: "🌐", titre: "Découvrir mon site et mes services", lien: "https://teeshastudio.pages.dev/" },
+    { icone: "📝", titre: "Formulaire de premier contact", lien: "https://formulairets.netlify.app/" },
   ],
 
   // RESSOURCES GRATUITES (lead magnets)
@@ -149,6 +172,6 @@ window.TEESHA = {
     siret: "immatriculation en cours",
     tva: "TVA non applicable, art. 293 B du CGI",
     email: "teeshastudio@gmail.com",
-    date: "19 octobre 2026",
+    date: "23 décembre 2026",
   },
 };
